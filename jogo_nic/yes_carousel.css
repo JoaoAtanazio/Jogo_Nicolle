@@ -1,0 +1,22 @@
+/* Fast carousel to emulate a short looping video by switching images quickly */
+.fast-carousel {
+    width: 100%;
+    max-width: 480px;
+    margin: 18px auto 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff0f4;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.fast-carousel img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    vertical-align: middle;
+}
+
+@media (max-width: 520px) {
+    .fast-carousel { max-width: 320px; }
+}

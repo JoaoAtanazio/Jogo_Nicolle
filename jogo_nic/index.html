@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pergunta Seríssima</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="carousel.css">
+    <script src="main.js"></script>
+</head>
+<body>
+    <audio id="bgAudio1" autoplay>
+        <source src="musiquinha.mp3" type="audio/mpeg">
+        Seu navegador não suporta o elemento de áudio.
+    </audio>
+    <audio id="bgAudio2">
+        <source src="musiquinha2.mp3" type="audio/mpeg">
+        Seu navegador não suporta o elemento de áudio.
+    </audio>
+    <script>
+        const audio1 = document.getElementById('bgAudio1');
+        const audio2 = document.getElementById('bgAudio2');
+        
+        audio1.volume = 1;
+        audio2.volume = 1;
+        
+        // Força o play automático imediatamente
+        window.addEventListener('load', function() {
+            audio1.muted = false;
+            audio1.play().catch(err => {
+                console.log('Autoplay bloqueado:', err);
+                // Se bloqueado, toca no primeiro clique
+                document.addEventListener('click', function() {
+                    audio1.play();
+                }, { once: true });
+            });
+        });
+        
+        audio1.addEventListener('ended', function() {
+            audio2.play();
+        });
+    </script>
+     <div class="custom-cursor site-wide">
+        <div class="pointer"></div>
+    </div>
+    <div class="container">
+        <div class="carousel-container">
+            <div class="carousel">
+                <div class="carousel-slide">
+                    <img src="img1 (2).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (1).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img11.jpg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (3).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1.jpg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (4).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (5).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img12.jpg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (6).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img2.jpg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (7).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (8).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img13.jpg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (9).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img3.jpg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (10).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (11).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img14.jpg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (12).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img4.jpg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (13).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (14).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img15.jpg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (15).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (1).png" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img5.jpg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (16).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (17).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (18).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img6.jpg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (19).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (20).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (21).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img7.jpg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (22).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (23).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (24).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img8.jpg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (25).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (26).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (27).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img9.jpg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (28).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (29).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (30).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img10.jpg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (32).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img1 (31).jpeg" alt="Foto nossa q bugou e n carregou, mas te amo!">
+                </div>
+            </div>
+            <button class="carousel-btn prev" onclick="changeSlide(-1)">❮</button>
+            <button class="carousel-btn next" onclick="changeSlide(1)">❯</button>
+            <div class="carousel-dots">
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+                <span class="dot" onclick="currentSlide(4)"></span>
+            </div>
+        </div>
+        <h1>Você vai me amar pra todo o sempre? Minha carinha de hallowen🎃</h1>
+        <div class="buttons">
+            <button class="yes-button" onclick="handleYesClick()">Yes</button>
+            <button class="no-button" onclick="handleNoClick()">No</button>
+        </div>
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

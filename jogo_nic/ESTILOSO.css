@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+    cursor:none;
+}
+body{
+      background: linear-gradient(
+    270deg,
+    #ffffff,
+    #F0EBE3,
+    #e0d4c0
+  );
+  background-size: 600% 600%;
+  cursor:none;
+
+  animation: gradienteClaro 12s ease infinite;
+}
+
+@keyframes gradienteClaro {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+  
+}
+
+.game_over{
+    text-align: center;
+    box-sizing: border-box;
+    height: 100vh;
+}
+.obstaculo{
+    margin-top: 50px;
+    transform: translateX(125px);
+}
+.obstaculo_baixo{
+    transform: translate(125px,-210px);
+}
+.dobra {
+    text-align: center;
+    margin-left: -200px;
+    transform: translateY(-13px);
+}
+.dobra2{
+    text-align: center;
+    margin-left: -300px;
+    transform: translateY(-220px);
+}
+.quina{
+    text-align: center;
+    margin-left: -400px;
+    transform: translate(153px, -17px);
+}
+.quina2{
+    text-align: center;
+    margin-left: -500px;
+    transform: translate(153px, -223px);
+}
+
+.quinabaixo{
+    text-align: center;
+    margin-left: -400px;
+    transform: translate(213px, -290px);
+}
+.quinabaixo2{
+    text-align: center;
+    margin-left: -500px;
+    transform: translate(213px, -360px);
+}
+.final{
+    text-align: center;
+    margin-left: -600px;
+    transform: translate(500px, -370px);
+}
+.final2{
+    text-align: center;
+    margin-left: -700px;
+    transform: translate(600px, -440px);
+}
+.finalbaixo{
+    text-align: center;
+    margin-left: -600px;
+    transform: translate(740px, -410px);
+}
+.finalbaixo2{
+    text-align: center;
+    margin-left: -700px;
+    transform: translate(840px, -707px);
+}
+.img{
+    transform: translate(1220px, -707px);
+}
+button {
+    background-color: #111111;
+    border: none;
+    color: white;
+    padding: 10px 30px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    transform: translate(-300px, 100px);
+}
+
+/* Custom Cursor Styles */
+.custom-cursor {
+    position: fixed;
+    width: 40px;
+    height: 40px;
+    pointer-events: none;
+    z-index: 9999;
+    display: none;
+}
+
+.custom-cursor.site-wide {
+    background-image: url('cursor.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Maze text formatting */
+.obstaculo, .obstaculo_baixo, .dobra, .dobra2, .quina, .quina2, .quinabaixo, .quinabaixo2, .final, .final2, .finalbaixo, .finalbaixo2 {
+}
+
+.hit {
+    pointer-events: auto;
+    display: inline;
+    padding: 0;
+    margin: 0;
+}
+
+.custom-cursor {
+	position: absolute;
+	top: 0;
+	left: 0;
+	display: none;
+}
+
+
+.box-bound {
+	display: block;
+	width: 30px;
+	height: 50px;
+	background-position: top left;
+	background-size: contain;
+	background-repeat: no-repeat;
+	transition: width 0.1s ease-in-out, height 0.1s ease-in-out;
+}
+
+.box-bound.active {
+	width: 20px;
+	height: 55px;
+}

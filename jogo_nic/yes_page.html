@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHAMAHAHAHAH!</title>
+    <link rel="stylesheet" href="./yes_style.css">
+    <link rel="stylesheet" href="./yes_carousel.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="header_text">Eu sabia que você diria sim👅😁😁!</h1>
+        <div class="gif_container">
+            <div class="fast-carousel">
+                <img id="frame" src="https://media.tenor.com/gUiu1zyxfzYAAAAi/bear-kiss-bear-kisses.gif" alt="Frame">
+            </div>
+        </div>
+    </div>
+    <script>
+        (function(){
+            const frames = [
+                'gif1.jfif',
+                'gif2.jfif',
+                'gif3.jpeg'
+            ];
+            // Preload
+            const preloaded = frames.map(src => { const i = new Image(); i.src = src; return i; });
+            let idx = 0;
+            const img = document.getElementById('frame');
+            const fps = 4; // frames per second (higher = faster)
+            const interval = Math.round(1000 / fps);
+            setInterval(() => {
+                idx = (idx + 1) % frames.length;
+                img.src = frames[idx];
+            }, interval);
+        })();
+    </script>
+</body>
+</html>
